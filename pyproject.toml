@@ -65,8 +65,8 @@ run-fake-server-surveillance = "ci.surveillance.runner:run"
 [tool.poetry.group.local-dev.dependencies]
 # Dependency for CI
 pre-commit = "^4.3.0"
-pylint = "^3.3.8"
-mypy = "^1.17.1"
+pylint = "^3.3.9"
+mypy = "^1.19.1"
 # Dependency of core logic
 
 # TODO: Let the dependencies for development to be optional
@@ -78,7 +78,7 @@ mypy = "^1.17.1"
 pytest = "^8.4.2"
 pytest-cov = "^6.2.1"
 #pytest-html = "^4.1.1"
-pytest-rerunfailures = "^15.1"
+pytest-rerunfailures = "^16.0"
 # Dependency for coverage report
 coverage = "^7.10"
 
@@ -87,10 +87,10 @@ optional = true
 
 [tool.poetry.group.docs.dependencies]
 mkdocs = "^1.4.3"
-mkdocs-material = "^9.6.15"
+mkdocs-material = "^9.7.6"
 mkdocs-autorefs = "^1.4.3"
 mkdocstrings = ">=0.24.1,<0.31.0"
 mkdocstrings-python = "^1.18.2"
 mike = "^2.1.3"
-mkdocs-git-revision-date-localized-plugin = "^1.4.7"
+mkdocs-git-revision-date-localized-plugin = "^1.5.0"
 mkdocs-git-committers-plugin-2 = {version = "^2.4.1", python = ">=3.8,<4"}
